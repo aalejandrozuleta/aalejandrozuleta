@@ -39,7 +39,7 @@ SaaS **multi-tenant** para controlar carteras de cobro diario en Colombia: app m
 
 **Stack:** TypeScript · NestJS · Next.js · React Native · PostgreSQL · Prisma · Redis · Zod
 
-🔗 [Ver Fiaro en mi portafolio](https://alejandrozuleta.netlify.app/es#fiaro) · El código es privado.
+🔗 [Ver Fiaro en mi portafolio](https://alejandrozuleta.netlify.app/es#fiaro)
 
 ---
 
