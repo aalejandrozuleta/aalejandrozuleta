@@ -25,26 +25,21 @@ Trabajo aplicando **Clean Architecture / Hexagonal / DDD**, testing automatizado
 
 ## 🚀 Proyecto destacado
 
-### 🏢 [saas-platform-backend](https://github.com/aalejandrozuleta/saas-platform-backend)
+### 💼 Fiaro — producto propio, en desarrollo
 
-Plataforma SaaS basada en **microservicios**, organizada como **monorepo (PNPM)**, con observabilidad completa y pipelines CI/CD end-to-end.
+SaaS **multi-tenant** para controlar carteras de cobro diario en Colombia: app móvil para el cobrador en ruta, pensada para trabajar sin señal, y panel web para ver la operación.
 
 **Arquitectura:**
-- 🌐 **NGINX** como reverse proxy / punto único de entrada
-- 🚪 **API Gateway** — routing, rate limiting, circuit breaker, health checks
-- 🔐 **Auth Service** — arquitectura hexagonal + DDD, cache, métricas
-- ⚙️ **Config Service** — feature flags, multi-tenant, políticas de contraseña, rate limits por tenant
-- 🔔 **Notification Service** — emails vía colas (BullMQ + Resend), notificaciones en tiempo real (WebSocket/Socket.io)
+- 📱 App móvil con **Expo / React Native** y panel web con **Next.js**
+- 🤝 Contratos **Zod** compartidos entre API, web y móvil
+- ⚙️ API **NestJS** con arquitectura modular por dominios y autenticación con **better-auth**
+- 🗄️ **PostgreSQL + Prisma**, almacenamiento **S3** y trabajos asíncronos con **BullMQ + Redis**
 
-**Observabilidad y calidad:**
-- 📊 Prometheus + Grafana (métricas y dashboards)
-- 📜 Loki + Promtail (centralización de logs)
-- ✅ CI (lint, test, build) + CodeQL (seguridad) + SonarCloud (calidad)
-- 🪝 Husky (pre-commit / pre-push / commit-msg)
+**Calidad:** pruebas con Vitest y Jest, y documentación de API.
 
-**Stack:** TypeScript · NestJS · PostgreSQL · Prisma · Redis · Docker · PNPM
+**Stack:** TypeScript · NestJS · Next.js · React Native · PostgreSQL · Prisma · Redis · Zod
 
-🔗 [Ver detalle de arquitectura](https://github.com/aalejandrozuleta/saas-platform-backend/blob/main/README-SaaS-Platform.md) · [API Gateway](https://github.com/aalejandrozuleta/saas-platform-backend/blob/main/services/api-gateway/README.md) · [Auth Service](https://github.com/aalejandrozuleta/saas-platform-backend/blob/main/services/auth-service/README.md)
+🔗 [Ver Fiaro en mi portafolio](https://alejandrozuleta.netlify.app/es#fiaro) · El código es privado.
 
 ---
 
