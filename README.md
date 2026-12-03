@@ -2,10 +2,11 @@
 
 # 👋 Jhoan Alejandro Valencia Zuleta
 
-### Backend Engineer | TypeScript · Node.js · NestJS | Microservices & Distributed Systems
+### Full-Stack Developer (Backend Focus) | TypeScript · NestJS · Next.js · Angular | Microservices & Distributed Systems
 
 Construyo **APIs escalables y arquitecturas de microservicios** listas para producción, con foco en **Clean/Hexagonal Architecture, DDD, observabilidad y seguridad**.
 
+[![Portafolio](https://img.shields.io/badge/Portafolio-18181B?style=for-the-badge&logo=netlify&logoColor=white)](https://alejandrozuleta.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aalejandrozuleta)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:valenciazuletaj@gmail.com)
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-success?style=for-the-badge)
@@ -108,6 +109,7 @@ Seguir profundizando como **Backend Engineer**, participando en el diseño de **
 
 ## 📫 Contacto
 
+- 🌐 Portafolio: [alejandrozuleta.netlify.app](https://alejandrozuleta.netlify.app)
 - 💼 LinkedIn: [in/aalejandrozuleta](https://linkedin.com/in/aalejandrozuleta)
 - 💻 GitHub: [@aalejandrozuleta](https://github.com/aalejandrozuleta)
 - ✉️ Email: [valenciazuletaj@gmail.com](mailto:valenciazuletaj@gmail.com)
